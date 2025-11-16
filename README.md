@@ -1,2 +1,1 @@
-# hello-world
-Este repositório é para praticar o fluxo do GitHub.
+Olá! Eu estou só testando o GitHub e aprendendo como funcionam commits e branches.
